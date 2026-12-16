@@ -23,7 +23,7 @@ the full stack when needed (React, Vue).
   <img align="center" height="30" width="40" src="https://cdn.worldvectorlogo.com/logos/php-4.svg">
   <img align="center" height="30" width="40" src="https://cdn.worldvectorlogo.com/logos/laravel-2.svg">
   <img align="center" height="30" width="40" src="https://cdn.worldvectorlogo.com/logos/javascript-1.svg">
-  <img align="center" height="30" width="40" src="https://cdn.worldvectorlogo.com/logos/react-2.svg">
-  <img align="center" height="30" width="40" src="https://cdn.worldvectorlogo.com/logos/vue-9.svg">
+  <img align="center" height="30" width="40" src="https://cdn.simpleicons.org/react">
+  <img align="center" height="30" width="40" src="https://cdn.simpleicons.org/vuedotjs">
   <img align="center" height="30" width="40" src="https://cdn.worldvectorlogo.com/logos/wordpress-icon-1.svg">
 </div>
